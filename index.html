@@ -1,0 +1,695 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="ja" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta name="robots" content="noindex,nofollow,noarchive">
+<!--
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+原則として、許可なしの再配布は禁止させていただきます。
+また、無料でお使いの方は、【ＰＲ枠】のリンクは全て削除禁止です。
+加工後の削除も禁止させていただいております。
+絶対に削除しないでお使いください。
+ご不明な点は、http://www.s-hoshino.com/info.html、または、
+http://www.megapx.com/info.htmlのフォームよりお問い合わせください。
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+-->
+<title>電子システム工学科　ディジタル回路Ⅱ演習</title>
+<meta name="Keywords" content="キーワード1,キーワード2,キーワード3,キーワード4,キーワード5" />
+<meta name="Description" content="クールな無料テンプレセット003 サンプル汎用ページ。ここにページの説明文を入れてください。" />
+<link rel="stylesheet" href="style.css" type="text/css" />
+</head>
+<body>
+<!--header start-->
+
+<div id="header">
+  <h1>電子システム工学科　ディジタル回路Ⅱ</h1>
+  <h2>VHDL実機演習</h2>
+  <div id="logo"> <a href="#"><img src="my_img/tsuki_logo2.gif" alt="ロゴ" /></a></div>
+
+
+  <ul id="head_ul">
+    <li><a href="#">サイトマップ</a></li>
+    <li><a href="#">運営者情報</a></li>
+  </ul>
+<!--   <div id="sub">http://www2.es.kagawa-nct.ac.jp/~tukiken/</div>-->
+</div>
+<!--/header end-->
+<!--nav start-->
+<div id="nav">
+  <ul>
+    <li><a href="#">HOME</a></li>
+    <li><strong>ﾃﾞｨｼﾞﾀﾙ回路II</strong></li>
+<!--    <li><a href="#">工学実験II</a></li>
+    <li><a href="#">電子回路特論</a></li>-->
+    <li><a href="#">教材基板情報</a></li>
+    <li><a href="#">その他</a></li>
+  </ul>
+</div>
+<!--/nav end-->
+<!--base start-->
+<div id="base">
+  <!--wrap start-->
+  <div id="wrap">
+    <!--contents start-->
+    <div id="contents">
+      <div id="pan"><a href="#">Home</a>＞<strong>ﾃﾞｨｼﾞﾀﾙ回路IIのページ</strong></div>
+      <div id="c_pad">
+
+  		<h3>更新情報</h3>
+        <ul class="list">
+			<li>2025年10月18日：QuartusPrime18.1の簡易操作マニュアルを更新しました。<span class="chui">NEW!</span></li>
+			<li>2025年8月19日：R7年度版のHPを更新しました。</li>
+<!--			<li>2021年11月11日：R3年度版のHPを開設しました。<span class="chui">NEW!</span></li>
+			<li>2020年1月30日：後期期末試験関連情報をアップしました。<span class="chui">NEW!</span></li>
+			<li>2019年11月26日：後期中間試験演習問題の解答例をアップしました。</li>
+			<li>2019年11月20日：後期中間試験関連情報をアップしました。</li>
+			<li>2019年10月25日：MAX基板情報をLINKに追加しました。</li>
+			<li>2019年10月23日：課題2～5の基板動作の動画をアップしました。</li>
+			<li>2019年7月18日：前期期末試験関連情報をアップしました。</li>
+			<li>2019年5月30日：前期中間試験関連情報をアップしました。</li>
+			<li>2018年5月27日：前期中間試験出題範囲と英単語をに記載（6月1日まで掲載）。</li>-->
+        </ul>
+
+  		<h3>連絡事項</h3>
+        <ul class="list">
+<!--			<li>2018年5月27日：前期中間試験出題範囲<span class="chui">NEW!</span></li>-->
+        </ul>
+
+
+
+
+		<a name="R7_kadai0"></a>
+        <h3>課題 ZERO　－ インテル社開発ツール「QuartusPrime18.1」の使用方法 －</h3>
+        <p>【目的】　簡単な回路サンプルを使用してQuartusPrimeの操作方法を習得する。</p>
+        <p><span class="chui">※操作方法は<a href="document/QuartusPrime18p1_Manual_2025.pdf" TARGET="_blank">QuartusPrime18.1簡易操作マニュアル（2025年度版）</a>を参照し実施する。</span></p>
+ <!--		<p>【方法1】　４ビット加算器を全加算器，半加算器を使用して作成し，コンパイル操作を学ぶ。</P>
+		<p>　４ビット加算器の構成は<a href ="document/Adder4.pdf" TARGET="_blank">こちら！！</a>
+        <p>【方法2】　サンプル回路「bincounter」をCPLDに実装し、2進数のカウント状況をLEDの表示状況で確認する。</p>-->	
+
+		<p>　 QuartusPrime18.1簡易操作マニュアル（2021年度版）は<a href="document/QuartusPrime18p1_Manual_2021.pdf" TARGET="_blank">こちら！！</a></p>
+		<p>　 QuartusII簡易操作マニュアル（H30年度版）は<a href="document/OuartusII_Manual_Ver3_H30_1017.pdf" TARGET="_blank">こちら！！</a></p>
+ <!--		<p>　 QuartusII簡易操作マニュアル（H29年度版）は<a href="document/OuartusII_manual_H29_1027.pdf" TARGET="_blank">こちら！！</a></p>
+		<p>【重要】LSIの使用しないピン（未使用ピン）はトライステートに設定してください。設定方法は<a href="document/UnusedPinSetting_H30_0515.pdf" TARGET="_blank">こちら！！</a></p>-->
+		<BR>
+        <h4>サンプル回路（bincounter）情報</h4>
+		<TABLE border="1" cellspacing="0" cellpadding="3">
+		<TR>
+			<TH align="center" width="160">ENTITY & PORT 情報</TH>
+			<TH align="center" width="100">真理値表</TH>
+			<TH align="center" width="200">ピン割当情報</TH>
+		</TR>
+		<TR>
+			<TD valign="top" align="center"><BR><a href="3ESpractice_img/BINCOUNTER_ENTITY.jpg"  TARGET="_blank" ><img src="3ESpractice_img/BINCOUNTER_ENTITY.jpg"  width="160" alt="ENTITYandPORT" title="拡大画像を表示するには画像をクリックしてください。"></a><BR><BR>
+			</TD>
+			<TD  valign="top" align="left" rowspan=2><BR>※なし。<BR>
+			</TD>
+			<TD  valign="top" align="center" rowspan=2><BR><a href="3ESpractice_img/BINCOUNTER_assignments.jpg"  TARGET="_blank" ><img src="3ESpractice_img/BINCOUNTER_assignments.jpg" width="230" alt="TRUE_TABLE" title="拡大画像を表示するには画像をクリックしてください。"></a><BR><BR>
+			</TD>
+
+		</TR>
+		<TR>
+			<TD valign="top" align="center"><BR><a href="3ESpractice_img/BINCOUNTER_FIG.jpg"  TARGET="_blank" ><img src="3ESpractice_img/BINCOUNTER_FIG.jpg" width="160" alt="FIG" title="拡大画像を表示するには画像をクリックしてください。"></a><BR><BR>
+			</TD>
+
+		</TR>
+		</TABLE>
+		<p><span class="chui">サンプル回路（<a href="3ESkadai_text/bincounter.vhd"  TARGET="_blank">bincounter.vhd</a>)はここ！！</span></p>
+
+ <!--       <p><span class="chui">※Ａ＝'１'、Ｂ＝'０'の場合と、Ｃ＝'１'、Ｄ＝'０'の場合に、Ｚが'１'となっているかを確認する。</span></p>-->
+
+		<BR>
+
+        <div align="right"><a href="#header"><img src="img/to_top.gif" alt="ページトップへ" border="0" /></a></div>
+		<BR><BR>
+
+	<a name="R7_kadai1"></a>
+        <h3>課題１　－ １秒カウンタ回路　－</h3>
+        <p>【目的】　順序回路のサンプルとして，同期式の１秒カウンタ（非同期リセット形）を作成する。</p>
+        <p>【方法】　１秒カウンタに１０進カウンタを接続し、１０進カウンタの出力をLED表示することで、１秒ごとに０から９までカウントされることを確認する。</p>
+
+
+		<BR>
+
+        <h4>設計仕様</h4>
+		<TABLE border="1" cellspacing="0" cellpadding="3">
+		<TR>
+			<TH align="center" width="160">ENTITY & PORT 情報</TH>
+			<TH align="center" width="100">真理値表</TH>
+			<TH align="center" width="200">ピン割当情報</TH>
+		</TR>
+		<TR>
+			<TD valign="top" align="center"><BR><a href="3ESpractice_img/CNT1SEC_ENTITY.jpg"  TARGET="_blank" ><img src="3ESpractice_img/CNT1SEC_ENTITY.jpg"  width="160" alt="ENTITYandPORT" title="拡大画像を表示するには画像をクリックしてください。"></a><BR><BR>
+			</TD>
+			<TD  valign="top" align="left" rowspan=2><BR>※設計条件で説明。<BR>
+			</TD>
+			<TD  valign="top" align="left" rowspan=2><BR>※動作チェック時に指定<BR>
+			</TD>
+
+		</TR>
+		<TR>
+			<TD valign="top" align="center"><BR><a href="3ESpractice_img/CNT1SEC_FIG.jpg"  TARGET="_blank" ><img src="3ESpractice_img/CNT1SEC_FIG.jpg" width="160" alt="FIG" title="拡大画像を表示するには画像をクリックしてください。"></a><BR><BR>
+			</TD>
+
+		</TR>
+		</TABLE>
+		<BR>
+
+		<TABLE border="1" cellspacing="0" cellpadding="3">
+		<TR>
+			<TH align="center">設計条件</TH>
+		</TR>
+		<TR>
+			<TD valign="top" align="left">
+					・1秒カウンタとする（25000000進カウンタ）。<BR>
+					・COUNTはカウント値出力である。<BR>
+					・COはカウント回数(25000000回）ごとにCLK時間分'1'を出力する。それ以外は'0'。<BR>
+					・COUNTの初期値は"0000000000000000000000000"、COの初期値は'0'とする。<BR>
+					・算術演算（加算）を使用する。そのためにはVHDL記述の最初に「use ieee.std_logic_unsigned.all;」を記述する。<BR>
+				<span class="chui">
+					--------------------------------------------<BR>
+					library ieee;<BR>
+					use ieee.std_logic_1164.all;<BR>
+					use ieee.std_logic_unsigned.all;<-算術加算使用に必要<BR>
+					--------------------------------------------<BR>
+				</span>
+			</TD>
+		</TR>
+		</TABLE>
+
+
+        <p><span class="chui">※VHDLファイルはcnt1sec.vhdとすること。</span></p>
+
+        <h4>動作確認</h4>
+        <h5>動作確認用回路</h5>
+		<TABLE border="1" cellspacing="0" cellpadding="3">
+		<TR>
+			<TH align="center" width="160">ENTITY & PORT 情報</TH>
+			<TH align="center" width="200">ピン割当情報</TH>
+		</TR>
+		<TR>
+			<TD valign="top" align="center"><BR><a href="3ESpractice_img/COUNTER10_ENTITY.jpg"  TARGET="_blank" ><img src="3ESpractice_img/COUNTER10_ENTITY.jpg"  width="160" alt="ENTITYandPORT" title="拡大画像を表示するには画像をクリックしてください。"></a><BR><BR>
+			</TD>
+			<TD  valign="top" align="center" rowspan=2><BR><a href="3ESpractice_img/COUNTER10_assignments.jpg"  TARGET="_blank" ><img src="3ESpractice_img/COUNTER10_assignments.jpg" width="260" alt="PIN_ASSIGNMENTS" title="拡大画像を表示するには画像をクリックしてください。"></a><BR><BR>
+			</TD>
+		</TR>
+		<TR>
+			<TD valign="top" align="center"><BR><a href="3ESpractice_img/COUNTER10_FIG.jpg"  TARGET="_blank" ><img src="3ESpractice_img/COUNTER10_FIG.jpg" width="160" alt="FIG" title="拡大画像を表示するには画像をクリックしてください。"></a><BR><BR>
+			</TD>
+		</TR>
+		<TR>
+			<TH colspan="3">回路構成</TH>
+		</TR>
+		<TR>
+			<TD colspan="3" align="center"><BR><a href="3ESpractice_img/COUNTER10_ARCH.jpg"  TARGET="_blank" ><img src="3ESpractice_img/COUNTER10_ARCH.jpg" width="500" title="拡大画像を表示するには画像をクリックしてください。"></a><BR><BR>CNT10(10進カウンタ)のVHDLファイルはここ!!。<br><a href="3ESkadai_text/cnt10.vhd"  TARGET="_blank" >cnt10.vhd</a>　　<a href="3ESkadai_text/counter10.vhd"  TARGET="_blank" >counter10.vhd</a></TD>
+		</TR>
+		</TABLE>
+		<BR>
+		<TABLE border="1" cellspacing="0" cellpadding="3">
+		<TR>
+			<TH align="center">回路動作</TH>
+		</TR>
+		<TR>
+			<TD valign="top" align="left">
+			１秒ごとに(LED2,LED3,LED4,LED5)を2進数としてカウント値が表示される。</TD>
+		</TR>
+		<TR>
+			<TD valign="top" align="center">
+			<video src="./movie/COUNTER10.mp4" controls loop width="450px"></video>
+			</TD>
+		</TR>
+		</TABLE>
+        <p><span class="chui">※VHDLファイルはcounter10.vhdとすること。</span></p>
+		<BR>
+
+        <div align="right"><a href="#header"><img src="img/to_top.gif" alt="ページトップへ" border="0" /></a></div>
+
+<BR><BR>
+
+
+	<a name="R7_kadai2"></a>
+        <h3>課題２　－ ７セグメントデコーダ　－</h3>
+        <p>【目的】　条件判定回路として，課題２で作成した回路の出力を７セグメントLEDに表示する回路を設計する。</p>
+        <p>【方法】　１秒ごとに０から９までカウント値が7セグメントLEDに表示されることを確認する。</p>
+
+
+		<BR>
+
+        <h4>設計仕様</h4>
+		<TABLE border="1" cellspacing="0" cellpadding="3">
+		<TR>
+			<TH align="center" width="160">ENTITY & PORT 情報</TH>
+			<TH align="center" width="100">真理値表</TH>
+			<TH align="center" width="200">ピン割当情報</TH>
+
+		</TR>
+		<TR>
+			<TD valign="top" align="center"><BR><a href="3ESpractice_img/SSD_DECODER_ENTITY.jpg"><img src="3ESpractice_img/SSD_DECODER_ENTITY.jpg"  width="150" alt="ENTITYandPORT" title="拡大画像を表示するには画像をクリックしてください。"></a><BR><BR>
+			</TD>
+			<TD  valign="top" align="left" rowspan=2><BR>※各自で作成する。<BR>
+			</TD>
+			<TD  valign="top" align="left" rowspan=2><BR>※動作チェック時に指定<BR>
+			</TD>
+
+		</TR>
+		<TR>
+			<TD valign="top" align="center"><BR><a href="3ESpractice_img/SSD_DECODER_FIG.jpg"><img src="3ESpractice_img/SSD_DECODER_FIG.jpg" width="160" alt="SSD_DECODER" title="拡大画像を表示するには画像をクリックしてください。"></a><BR><BR>
+			</TD>
+
+		</TR>
+		</TABLE>
+		<BR>
+
+		<TABLE border="1" cellspacing="0" cellpadding="3">
+		<TR>
+			<TH align="center">表示パターン</TH>
+		</TR>
+		<TR>
+			<TD align="center"><BR><a href="3ESpractice_img/SSD_DECODER_DISP.jpg"><img src="3ESpractice_img/SSD_DECODER_DISP.jpg" width="300" alt="DISPLAY_PATTERN" title="拡大画像を表示するには画像をクリックしてください。"></a><BR><BR></TD>
+		</TR>
+		</TABLE>
+
+		<BR>
+
+        <h4>真理値表</h4>
+        <h5>真理値表作成</h5>
+		<BR>
+        <div align="center"><a href="3ESpractice_img/SSD_DECODER_TrueTable.jpg"><img src="3ESpractice_img/SSD_DECODER_TrueTable.jpg" width="550" alt="true table" title="拡大画像を表示するには画像をクリックしてください。">></a></div>
+        <BR>
+
+		<p align="left"><B>－使用するVHDL構文－</B><BR>
+				【同時処理文では】<BR>with ～ select構造を使用。<BR>
+				【順次処理文では】<BR>process記述で case～when構文を使用。
+		</p>
+        <p><span class="chui">
+			※<a href="3ESpractice_app/SSD_DECODER_TT.xlsx" target="_blank">真理値表ファイル</a>を完成させる。<BR>
+			※出力は'0'でLED点灯。<BR>
+        	※VHDLファイルはssd_decoder.vhdとすること。</span></p>
+ 		<BR>
+
+        <h4>動作確認</h4>
+        <h5>動作確認用回路</h5>
+		<TABLE border="1" cellspacing="0" cellpadding="3">
+		<TR>
+			<TH align="center" width="160">ENTITY & PORT 情報</TH>
+			<TH align="center" width="200">ピン割当情報</TH>
+		</TR>
+		<TR>
+			<TD valign="top" align="center"><BR><a href="3ESpractice_img/SSD_DISP_ENTITY.jpg"  TARGET="_blank" ><img src="3ESpractice_img/SSD_DISP_ENTITY.jpg"  width="160" alt="ENTITYandPORT" title="拡大画像を表示するには画像をクリックしてください。"></a><BR><BR>
+			</TD>
+			<TD  valign="top" align="center" rowspan=2><BR><a href="3ESpractice_img/SSD_DISP_assignments.jpg"  TARGET="_blank" ><img src="3ESpractice_img/SSD_DISP_assignments.jpg" width="260" alt="PIN_ASSIGNMENTS" title="拡大画像を表示するには画像をクリックしてください。"></a><BR><BR>
+			</TD>
+		</TR>
+		<TR>
+			<TD valign="top" align="center"><BR><a href="3ESpractice_img/SSD_DISP_FIG.jpg"  TARGET="_blank" ><img src="3ESpractice_img/SSD_DISP_FIG.jpg" width="160" alt="FIG" title="拡大画像を表示するには画像をクリックしてください。"></a><BR><BR>
+			</TD>
+		</TR>
+		<TR>
+			<TH colspan="3">回路構成</TH>
+		</TR>
+		<TR>
+			<TD colspan="3" align="center"><BR><a href="3ESpractice_img/SSD_DISP_ARCH.jpg"  TARGET="_blank" ><img src="3ESpractice_img/SSD_DISP_ARCH.jpg" width="500" title="拡大画像を表示するには画像をクリックしてください。"></a><BR><BR><span class="chui">※COUNTER10は課題２で作成したものを使用する。</span></TD>
+		</TR>
+		</TABLE>
+		<BR>
+		<TABLE border="1" cellspacing="0" cellpadding="3">
+		<TR>
+			<TH align="center">回路動作</TH>
+		</TR>
+		<TR>
+			<TD valign="top" align="left">
+			4個の７セグメント表示器に，1秒ごとに0->1->2->3->4->5->6->7->8->9->0-1の数字が繰り返し表示される。
+			</TD>
+		</TR>
+		<TR>
+			<TD valign="top" align="center">
+			<video src="./movie/SSD_DISP.mp4" controls loop width="450px"></video>
+			</TD>
+		</TR>
+		</TABLE>
+        <p><span class="chui">※VHDLファイルはssd_disp.vhdとすること。</span></p>
+		<BR>
+		<BR>
+
+		<a name="R7_kadai3"></a>
+        <h3>課題３　－ シフトレジスタ応用　－</h3>
+        <p>【目的】　ループ型シフト動作回路を作成する。</p>
+        <p>【方法】　LEDが１つだけ点灯する。1秒ごとに点灯箇所がLED5→LED2の方向に移動し，LED2の点灯の後にLED5が点灯することを確認する。</p>
+
+
+		<BR>
+
+        <h4>設計仕様</h4>
+		<TABLE border="1" cellspacing="0" cellpadding="3">
+		<TR>
+			<TH align="center" width="160">ENTITY & PORT 情報</TH>
+			<TH align="center" width="100">真理値表</TH>
+			<TH align="center" width="200">ピン割当情報</TH>
+		</TR>
+		<TR>
+			<TD valign="top" align="center"><BR><a href="3ESpractice_img/SHIFT_REG_ENTITY.jpg" TARGET="_blank" ><img src="3ESpractice_img/SHIFT_REG_ENTITY.jpg"  width="160" alt="ENTITYandPORT" title="拡大画像を表示するには画像をクリックしてください。"></a><BR><BR>
+			</TD>
+			<TD  valign="top" align="left" rowspan=2><BR>※設計条件で説明。<BR>
+			</TD>
+			<TD  valign="top" align="left" rowspan=2><BR>※動作チェック時に指定<BR>
+			</TD>
+
+		</TR>
+		<TR>
+			<TD valign="top" align="center"><BR><a href="3ESpractice_img/SHIFT_REG_FIG.jpg" TARGET="_blank" ><img src="3ESpractice_img/SHIFT_REG_FIG.jpg" width="160" alt="SSD_DECODER" title="拡大画像を表示するには画像をクリックしてください。"></a><BR><BR>
+			</TD>
+
+		</TR>
+		</TABLE>
+		<BR>
+
+		<TABLE border="1" cellspacing="0" cellpadding="3">
+		<TR>
+			<TH align="center">設計条件</TH>
+		</TR>
+		<TR>
+			<TD valign="top" align="left">
+				・CLKの立ち上がり時刻で、SRが左シフトする。<BR>
+				・SRの初期値は"1110"とする。<BR>
+				・最上位ビットは最下位ビットへ移動する。<BR>
+				<span class="chui">※SRは、1110->1101->1011->0111->1110->1101->　を繰り返す。</span>
+			</TD>
+		</TR>
+		</TABLE>
+        <p><span class="chui">※VHDLファイルはshift_reg.vhdとすること。</span></p>
+ 		<BR>
+
+        <h4>動作確認</h4>
+        <h5>動作確認用回路</h5>
+		<TABLE border="1" cellspacing="0" cellpadding="3">
+		<TR>
+			<TH align="center" width="160">ENTITY & PORT 情報</TH>
+			<TH align="center" width="200">ピン割当情報</TH>
+		</TR>
+		<TR>
+			<TD valign="top" align="center"><BR><a href="3ESpractice_img/ShiftRegister_ENTITY.jpg" TARGET="_blank" ><img src="3ESpractice_img/ShiftRegister_ENTITY.jpg"  width="160" alt="ENTITYandPORT" title="拡大画像を表示するには画像をクリックしてください。"></a><BR><BR>
+			</TD>
+			<TD  valign="top" align="center" rowspan=2><BR><a href="3ESpractice_img/ShiftRegister_assignments.jpg" TARGET="_blank" ><img src="3ESpractice_img/ShiftRegister_assignments.jpg" width="260" alt="PIN_ASSIGNMENTS" title="拡大画像を表示するには画像をクリックしてください。"></a><BR><BR>
+			</TD>
+		</TR>
+		<TR>
+			<TD valign="top" align="center"><BR><a href="3ESpractice_img/ShiftRegister_FIG.jpg" TARGET="_blank" ><img src="3ESpractice_img/ShiftRegister_FIG.jpg" width="160" alt="FIG" title="拡大画像を表示するには画像をクリックしてください。"></a><BR><BR>
+			</TD>
+		</TR>
+		<TR>
+			<TH colspan="3">回路構成</TH>
+		</TR>
+		<TR>
+			<TD colspan="3" align="center"><BR><a href="3ESpractice_img/ShiftRegister_ARCH.jpg" TARGET="_blank" ><img src="3ESpractice_img/ShiftRegister_ARCH.jpg" width="500" title="拡大画像を表示するには画像をクリックしてください。"></a><BR><BR><span class="chui">※CNT1SECは課題２で作成したものを使用する。</span></TD>
+		</TR>
+		</TABLE>
+		<BR>
+		<TABLE border="1" cellspacing="0" cellpadding="3">
+		<TR>
+			<TH align="center">回路動作</TH>
+		</TR>
+		<TR>
+			<TD valign="top" align="left">
+			１秒ごとに(LED2,LED3,LED4,LED5)の1箇所の点灯箇所がLED5->LED4->LED3->LED2と変化し，その後もLED5->LED4->LED3->LED2の点灯が繰り返される。
+			</TD>
+		</TR>
+		<TR>
+			<TD valign="top" align="center">
+			<video src="./movie/ShiftRegister.mp4" controls loop width="450px"></video>
+			</TD>
+		</TR>
+		</TABLE>
+        <p><span class="chui">※VHDLファイルはshift_reg.ShiftRegister.vhdとすること。</span></p>
+		<BR>
+
+        <div align="right"><a href="#header"><img src="img/to_top.gif" alt="ページトップへ" border="0" /></a></div>
+
+<BR><BR>
+
+
+
+        <div align="right"><a href="#header"><img src="img/to_top.gif" alt="ページトップへ" border="0" /></a></div>
+
+<BR><BR>
+
+
+		<a name="R7_kadai4"></a>
+        <h3>課題４　－ マルチプレクサ　－</h3>
+        <p>【目的】　４ビット４入力１出力マルチプレクサ回路をサンプルとし、条件判定回路を設計する。</p>
+        <p>【方法】　1秒ごとにセレクト入力(SEL)が"1110"->"1101"->"1011"->"0111"->"1110"･･･と変化することで，1秒ごとに７セグLEDの表示が3->2->1->0->3と繰り返し変化する。</p>
+
+
+		<BR>
+
+        <h4>設計仕様</h4>
+		<TABLE border="1" cellspacing="0" cellpadding="3">
+		<TR>
+			<TH align="center" width="160">ENTITY & PORT 情報</TH>
+			<TH align="center" width="100">真理値表</TH>
+			<TH align="center" width="200">ピン割当情報</TH>
+		</TR>
+		<TR>
+			<TD valign="top" align="center"><BR><a href="3ESpractice_img/MULTIPLEXER_ENTITY.jpg" TARGET="_blank" ><img src="3ESpractice_img/MULTIPLEXER_ENTITY.jpg"  width="165" alt="ENTITYandPORT" title="拡大画像を表示するには画像をクリックしてください。"></a><BR><BR>
+			</TD>
+			<TD  valign="top" align="center"><BR><a href="3ESpractice_img/MULTIPLEXER_TrueTable.jpg" TARGET="_blank" ><img src="3ESpractice_img/MULTIPLEXER_TrueTable.jpg" width="115" alt="TRUE_TABLE" title="拡大画像を表示するには画像をクリックしてください。"></a>
+			</TD>
+			<TD  valign="top" align="left" rowspan=2><BR>※動作チェック時に指定<BR>
+			</TD>
+
+		</TR>
+		<TR>
+			<TD valign="top" align="center"><BR><a href="3ESpractice_img/MULTIPLEXER_FIG.jpg" TARGET="_blank" ><img src="3ESpractice_img/MULTIPLEXER_FIG.jpg" width="160" alt="SSD_DECODER" title="拡大画像を表示するには画像をクリックしてください。"></a><BR><BR>
+			</TD>
+			<TD valign="top" align="left"><BR>
+				SELは"1110", "1101", "1011", "0111"以外をエラー入力とし、"1110"(X"E")をDOUTとして出力する。
+			</TD>
+		</TR>
+		</TABLE>
+		<BR>
+		<p align="left"><B>－使用するVHDL構文－</B><BR>
+				【同時処理文では】<BR>with ～ select構造を使用。<BR>
+				【順次処理文では】<BR>process記述で case～when構文を使用。
+		</p>
+
+
+        <p><span class="chui">※VHDLファイルはmultipulexer.vhdとすること。</span></p>
+ 		<BR>
+
+         <h4>動作確認</h4>
+        <h5>動作確認用回路</h5>
+		<TABLE border="1" cellspacing="0" cellpadding="3">
+		<TR>
+			<TH align="center" width="160">ENTITY & PORT 情報</TH>
+			<TH align="center" width="200">ピン割当情報</TH>
+		</TR>
+		<TR>
+			<TD valign="top" align="center"><BR><a href="3ESpractice_img/MUX_ENTITY.jpg" TARGET="_blank" ><img src="3ESpractice_img/MUX_ENTITY.jpg"  width="160" alt="ENTITYandPORT" title="拡大画像を表示するには画像をクリックしてください。"></a><BR><BR>
+			</TD>
+			<TD  valign="top" align="center" rowspan=2><BR><a href="3ESpractice_img/MUX_assignments.jpg" TARGET="_blank"><img src="3ESpractice_img/MUX_assignments.jpg" width="260" alt="PIN_ASSIGNMENTS" title="拡大画像を表示するには画像をクリックしてください。"></a><BR><BR>
+			</TD>
+		</TR>
+		<TR>
+			<TD valign="top" align="center"><BR><a href="3ESpractice_img/MUX_FIG.jpg" TARGET="_blank"> <img src="3ESpractice_img/MUX_FIG.jpg" width="160" alt="FIG" title="拡大画像を表示するには画像をクリックしてください。"></a><BR><BR>
+			</TD>
+		</TR>
+		<TR>
+			<TH colspan="3">回路構成</TH>
+		</TR>
+		<TR>
+			<TD colspan="3" align="center"><BR><a href="3ESpractice_img/MUX_ARCH.jpg" TARGET="_blank" ><img src="3ESpractice_img/MUX_ARCH.jpg" width="500" title="拡大画像を表示するには画像をクリックしてください。"></a><BR><BR><span class="chui">※SSD_DECODERは課題３，ShiftRegisterは課題４で作成したものを使用する。</span><br>DISP_DATA（3,2,1,0)を出力）のVHDLファイルはここ(<a href="3ESkadai_text/disp_data.vhd"  TARGET="_blank" >disp_data.vhd</a>)。</TD>
+		</TR>
+		</TABLE>
+		<BR>
+		<TABLE border="1" cellspacing="0" cellpadding="3">
+		<TR>
+			<TH align="center">回路動作</TH>
+		</TR>
+		<TR>
+			<TD valign="top" align="left">
+			DISP_DATAからDAに"0011"(3),DBに"0010"(2),DCに"0001"(1),DDに"0000"(0)が出力される。1秒ごとにシフトレジスタから"1110","1101","1011","0111"が出力されるので，１秒ごとに7セグメントLEDに3,2,1,0,3,2,1,0,3･･･（繰り返し）が表示される。
+			</TD>
+		</TR>
+		<TR>
+			<TD valign="top" align="center">
+			<video src="./movie/MUX.mp4" controls loop width="450px"></video>
+			</TD>
+		</TR>
+		</TABLE>
+        <p><span class="chui">※VHDLファイルはmux.vhdとすること。</span></p>
+		<BR>
+		<BR>
+		<P>※課題５まで達成した人は，下記の課題もやってみましょう。</P>
+		<BR>		
+		<TABLE border="1" cellspacing="0" cellpadding="3">
+		<TR><TD>【追加課題5-1】<BR>出力ENに"0000"を出力するのではなく，ShiftRegisterからの出力SRをENに出力してみよう。</TD></TR>
+		<TR><TD>　表示される７セグメント表示器が1秒ごとに切り替わっていく。</TD></TR>
+		<TR>
+			<TD valign="top" align="center">
+			<video src="./movie/kadai5Plus1.mp4" controls loop width="450px"></video>
+			</TD>
+		</TR>
+		</TABLE>
+		<BR>
+		<BR>
+
+		<TABLE border="1" cellspacing="0" cellpadding="3">
+		<TR><TD>【追加課題5-2】<BR>出力ENに"0000"を出力するのではなく，ShiftRegisterからの出力SRをENに出力してみよう。<BR>さらに，ShiftRegister内の1秒カウンタを1ミリ秒カウンタに変更してみよう。</TD></TR>
+		<TR><TD>　４つの７セグメント表示器に0123の数字が表示されたままになる。</TD></TR>
+		<TR>
+			<TD valign="top" align="center">
+			<video src="./movie/kadai5Plus2.mp4" controls loop width="450px"></video>
+			</TD>
+		</TR>
+		</TABLE>
+		<BR>
+		<BR>
+        <div align="right"><a href="#header"><img src="img/to_top.gif" alt="ページトップへ" border="0" /></a></div>
+
+<BR><BR>
+
+
+
+ <!--	<div style="background-image:url(img/head.jpg)">
+      VHDL
+    </div> <-->
+
+	<BR><BR>
+
+
+
+		<a name="R7_report"></a>
+        <h3>演習レポートについて</h3>
+        <h5>書　　式</h4>
+		<p>
+		(1)用紙サイズはA4とする。<BR>
+		(2)表紙をつける。<BR>
+		(3)提出日を表紙に記載する。<BR>
+		(4)作業期間を表紙に記載する。<BR>
+		(5)目次をつける。<BR>
+		(6)考察を記載する。演習生じた不具合（QuartusPrime使用上のトラブル、その他エラーなど）について等。<BR>
+		(7)動作検証結果について，どういう結果だったので正常動作したということを明記すること。<BR>
+		(8)ページ番号をつける。※ただし表紙、目次には付けず、本文から１ページとする。<BR>
+		(9)レポート書式は<a href="3ESkagai_app/report_template.docx">推奨書式</a>は使用する。<BR>
+<!--		(9)左上の１箇所ホッチキス止めとする。<BR> -->
+		</p>
+
+        <h5>提出期日</h4>
+		<p><B><span class="chui">随時、指定します。</span></B></p>
+
+        <h5>レポート作成時の注意事項</h4>
+		<p>
+		(1)図には図番号とタイトルをつける。図に下に記述する。<BR>
+		(2)表には表番号とタイトルをつける。表に上に記述する。<BR>
+		(3)式を記述する場合は、式番号を付ける。<BR>
+		(4)本文中で、図表等を引用して説明する文章を記述する。<BR>
+		(5)VHDLリストはテキストボックスを用い，テキストボックス内にVHDLコードを記載する。<BR>
+		<B><span class="chui">※テキストボックス内のVHDLをすべて選択し，右クリック。「段落」を選択。間隔の行間を「最小値」にし，0ptに設定することで，行間を詰めること。</span></B><BR>
+
+		(6)感想は書かない。感想と考察を混同しない。<BR>
+		<B><span class="chui">※文中にて、「....を図?に示す。図?より、設計とおりの動作をしていることが確認できる。」といった文章があるかどうかでレポートの評価が変わってくる。レポートは「報告書」であって、読む人に情報を提供し、理解してももらう（わかりやすいと感じてもらう）というスタンスが重要！！。</span></B></p>
+	
+        <h4><span class="chui">※諸注意</span></h4>
+		<p>
+		(1)授業時間内の「動作チェック」と「レポート提出（正解）」で課題達成とする。<BR>
+		(2)レポート提出（正解）のみでも評価対象とするが、(1)より評価が下がる。<BR>
+<!--		(3)レポート記載のシミュレーション波形は、<a href="etc.html#GIMP">GIMP</a>等の画像処理ソフト等を使用し背景色が白色になるようにする。<BR>
+		　※トナー消費低減のため協力を。--><p>
+
+		<BR><BR>
+
+        <div align="right"><a href="#header"><img src="img/to_top.gif" alt="ページトップへ" border="0" /></a></div>
+
+		<BR>
+
+      </div>
+    </div>
+    <!--/contents end-->
+    <!--side start-->
+    <div id="side">
+      <div class="side_box">
+        <h3>MENU</h3>
+        <ul>
+ <!-- 			<li><a href="../index.php">HOME</a></li>
+    		<li><a href="#">ﾃﾞｨｼﾞﾀﾙ回路II</a></li>
+    		<li><a href="#">工学実験II</a></li>
+    		<li><a href="#">電子回路特論</a></li>
+    		<li><a href="#">教材基板情報</a></li>
+    		<li><a href="etc.html">その他</a></li>-->
+
+        </ul>
+      </div>
+
+      <div class="side_box">
+        <h3>CONTENTS</h3>
+        <ul>
+		<li><a href="#R7_kadai0">課題0（QuartusII）</a></li>
+ <!--   		<li><a href="#H29_kadai1">課題1（SR-FF）</a></li> -->
+    		<li><a href="#R7_kadai1">課題1（ｶｳﾝﾀ）</a></li>
+    		<li><a href="#R7_kadai2">課題2（7ｾｸﾞﾃﾞｺｰﾀﾞ）</a></li>
+   		<li><a href="#R7_kadai3">課題3（ｼﾌﾄﾚｼﾞｽﾀ）</a></li>
+    		<li><a href="#R7_kadai4">課題4（ﾏﾙﾁﾌﾟﾚｸｻ）</a></li>
+ <!--  			<li><a href="#">課題6（応用演習）</a></li> -->
+   			<li><a href="#R7_report">ﾚﾎﾟｰﾄについて</a></li>
+
+        </ul>
+      </div>
+
+      <div class="side_box">
+        <h3>LINK</h3>
+        <ul>
+   			<li><a href="https://webclass.kosen-k.go.jp/" TARGET="_blank">WebClass</a></li>
+<!--   			<li><a href="../dl_komoconf2/komoconf_3es.php" TARGET="_blank">課題達成状況</a></li>
+    		<li><a href="http://150.15.80.231:81/uploader2019/R1_es3.php">レポート提出</a></li>
+    		<li><a href="http://www2.es.kagawa-nct.ac.jp/~tukiken/jirei.html#max5" TARGET="_blank">MAXV基板情報</a></li>-->
+        </ul>
+      </div>
+
+      <div class="side_box">
+        <h3>Information</h3>
+        <ul>
+         <li><a href="#">サイトマップ</a></li>
+          <li><a href="#">運営者情報</a></li>
+        </ul>
+      </div>
+
+ <!--     <div id="side_pr">
+        <h3>Advertising</h3>
+        <ul>
+          <li><a href="#" target="_blank">サンプル広告</a></li>
+          <li><a href="#" target="_blank">サンプルリンク</a></li>
+        </ul>
+      </div>
+ -->
+	</div>
+    <!--/side end-->
+  </div>
+  <!--/wrap end-->
+  <!--f_menu start-->
+  <div id="f_menu">
+    <ul>
+<!--       		<li><a href="../index.php">トップページ</a></li>
+    		<li><a href="#">ﾃﾞｨｼﾞﾀﾙ回路II</a></li>
+    		<li><a href="#">工学実験II</a></li>
+    		<li><a href="#">電子回路特論</a></li>-->
+    		<li><a href="#">教材基板情報</a></li>
+   			<li><a href="#">その他</a></li>
+<!--      <li>-</li>-->
+<!--      <li><a href="#">サイトマップ</a></li>-->
+<!--      <li><a href="#">運営者情報</a></li>-->
+    </ul>
+    <div id="tmplby">
+<!--　削除禁止【ＰＲ枠】ここから　-->
+<!--prno.130321ver2.01set016-->
+Design by <a href="http://www.megapx.com/" target="_blank">Megapx</a>　
+Template by <a href="http://www.s-hoshino.com/" target="_blank">s-hoshino.com</a>
+<!--　/削除禁止【ＰＲ枠】ここまで　-->
+    </div>
+  </div>
+  <!--/f_menu end-->
+  <address>
+   Copyright (C) 2009 香川高等専門学校　電子システム工学科 月本研究室 All Rights Reserved.
+  </address>
+</div>
+<!--/base end-->
+</body>
+</html>
